@@ -1,0 +1,27 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDES / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python (Legacy/Cleanup safety)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node / Web (Future proofing)
+node_modules/
+package-lock.json
+yarn.lock
+npm-debug.log*
+
+# Chrome Extension Specific
+*.pem
+*.crx

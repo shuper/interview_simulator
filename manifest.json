@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "LeetCode 150 Simulator",
+    "version": "1.0",
+    "description": "Pick a random unsolved problem from the Top 150 list.",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://leetcode.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    }
+}
